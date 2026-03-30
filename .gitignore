@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+[Dd]ebug/
+[Rr]elease/
+
+# Node/Vite/Vue
+node_modules/
+dist/
+.vscode/
+.eslintcache
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
